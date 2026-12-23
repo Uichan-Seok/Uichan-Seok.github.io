@@ -1,0 +1,75 @@
+/* Readability refinement: unified academic palette, clearer text hierarchy. */
+:root {
+  --ink: #172b3b;
+  --blue: #244d6a;
+  --accent: #244d6a;
+  --muted: #495967;
+  --line: #dde4e8;
+  --paper: #ffffff;
+  --body-copy: #344654;
+  --quiet-gold: #a18750;
+}
+body { color: var(--ink); font-size: 16px; line-height: 1.65; }
+a, .person-link { color: var(--accent); text-decoration-color: #8ba0af; }
+a:hover, .person-link:hover { color: #16384f; text-decoration-color: currentColor; }
+a:focus-visible, summary:focus-visible { outline-color: var(--accent); }
+.brand { color: var(--ink); }
+.brand span { color: var(--muted); letter-spacing: .12em; }
+nav a { color: var(--ink); font-weight: 500; }
+nav a:hover { color: var(--accent); text-decoration: underline; }
+h1, h2, h3, .intro { color: var(--ink); }
+h1 { letter-spacing: -.04em; }
+h1 span { color: var(--muted); }
+.eyebrow, .number, .status { color: var(--accent); font-weight: 600; }
+.eyebrow { letter-spacing: .12em; }
+.hero .role { color: var(--body-copy); font-weight: 500; font-size: 17px; margin-bottom: 10px; }
+.profile-links { font-size: 14px; margin-bottom: 27px; }
+.profile-links a { font-weight: 500; text-underline-offset: 4px; }
+.hero .intro { font-size: 29px; line-height: 1.40; max-width: none; margin-bottom: 22px; }
+.hero .bio { color: var(--body-copy); line-height: 1.7; margin-bottom: 20px; }
+.hero .vision { margin-bottom: 0; }
+.portrait figcaption { color: var(--muted); }
+.section { border-color: var(--line); }
+.section-heading { margin-bottom: 35px; }
+.section-heading .eyebrow { margin-bottom: 10px; }
+.section-intro { max-width: 740px; color: var(--body-copy); font-size: 15px; line-height: 1.65; }
+.research-review .section-heading { margin-bottom: 32px; }
+.research-story { border-top-color: var(--blue); padding-top: 20px; }
+.story-heading .number { font-family: Arial, Helvetica, sans-serif; font-size: 12px; letter-spacing: .025em; }
+.story-heading h3 { font-size: 27px; line-height: 1.25; min-height: 2.55em; margin: 12px 0 18px; }
+.research-questions .question-item > summary { color: var(--blue); font-weight: 600; font-size: 16px; line-height: 1.55; padding: 14px 0; }
+.research-questions .question-item > summary::marker { color: var(--blue); }
+.research-questions .question-item > summary:hover { color: #16384f; }
+.research-brief p { line-height: 1.65 !important; }
+.research-figure figcaption { color: var(--muted); }
+.pipeline-note { color: var(--body-copy); font-size: 14px; margin: 15px 0 25px; }
+.publications > li { border-bottom: 1px solid var(--line); padding: 0 0 24px; margin: 0 0 22px; }
+.publications > li:last-child { margin-bottom: 0; border-bottom: 0; }
+.pub-meta { color: var(--muted); margin-bottom: 8px; font-size: 12px; }
+.publications h3 { font-size: 20px; line-height: 1.35; font-weight: 600; margin-bottom: 10px; }
+.publications h3 a { color: var(--accent); }
+.publications h3 a:hover { color: #16384f; text-decoration: underline; }
+.publications p { color: var(--body-copy); line-height: 1.55; margin-bottom: 4px; }
+.publications .venue { color: var(--muted); }
+.publications .text-link { margin-top: 10px; font-size: 13px; }
+.authorship-note, .timeline .date, .timeline .disclosure p { color: var(--muted); }
+.timeline p, .disclosure p, .detail-list li, .service-record ul { color: var(--body-copy); }
+.service-record, .service-summary { border-top-color: var(--quiet-gold); }
+.gold-label { color: #765c2c; }
+.button, .button:hover { color: #fff; background: var(--blue); }
+.ambient-motion-toggle { color: var(--muted) !important; }
+@media(max-width: 760px) {
+  .header { gap: 18px; }
+  nav a { font-size: 12px; }
+  .hero { gap: 30px; }
+  .hero .intro { font-size: 26px; line-height: 1.35; margin-bottom: 20px; }
+  .hero .bio { line-height: 1.65; margin-bottom: 18px; }
+  .profile-links { font-size: 13px; margin-bottom: 23px; }
+  .section { padding: 38px 0; }
+  .section-heading { margin-bottom: 27px; }
+  .research-review .section-heading { margin-bottom: 28px; }
+  .story-heading h3 { font-size: 25px; min-height: 0; margin-bottom: 16px; }
+  .research-questions .question-item > summary { font-size: 15px; line-height: 1.6; }
+  .publications h3 { font-size: 18px; line-height: 1.4; }
+  .publications > li { padding-bottom: 20px; margin-bottom: 20px; }
+}
