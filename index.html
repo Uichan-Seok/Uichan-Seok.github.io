@@ -44,6 +44,21 @@
       #publications .citation-list { font-size: 15px; line-height: 1.72; padding-left: 1.35rem; }
       #publications .citation-list li { margin-bottom: 15px; padding-left: .2rem; }
     }
+    /* Research questions use a distinct editorial serif voice. */
+    #research .research-questions .question-item > summary {
+      font-family: Georgia, "Times New Roman", serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 19px;
+      line-height: 1.45;
+      color: var(--blue);
+      padding: 15px 0;
+    }
+    #research .research-questions .question-item > summary::marker { font-style: normal; font-size: .78em; }
+    #research .research-questions .question-item > summary:hover { color: #16384f; }
+    @media (max-width: 760px) {
+      #research .research-questions .question-item > summary { font-size: 18px; line-height: 1.48; padding: 14px 0; }
+    }
   </style>
 </head>
 <body>
