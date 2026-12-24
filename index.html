@@ -104,6 +104,18 @@
       #cv .timeline .date { padding: 0; }
       #cv .honors li { grid-template-columns: 65px minmax(0,1fr); }
     }
+    /* Research identity: the three methods directly support the resilience goal. */
+    #about .research-methods { display: grid; grid-template-columns: minmax(0, 1fr) 20px minmax(0, 1fr) 20px minmax(0, 1.12fr); column-gap: 10px; align-items: start; max-width: 560px; margin: 0 0 24px; padding: 15px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    #about .research-methods .method { min-width: 0; }
+    #about .research-methods .method strong { display: block; color: var(--blue); font-size: 19px; line-height: 1.3; font-weight: 600; letter-spacing: -.025em; }
+    #about .research-methods .method span { display: block; color: var(--muted); font-size: 12px; line-height: 1.45; margin-top: 5px; }
+    #about .research-methods .method-arrow { color: #8197A5; text-align: center; font-size: 18px; line-height: 1.45; }
+    @media(max-width: 760px) {
+      #about .research-methods { max-width: 100%; grid-template-columns: minmax(0,1.05fr) 12px minmax(0,.9fr) 12px minmax(0,1.18fr); column-gap: 5px; padding: 13px 0; margin-bottom: 20px; }
+      #about .research-methods .method strong { font-size: clamp(13px, 3.8vw, 18px); }
+      #about .research-methods .method span { font-size: 11px; }
+      #about .research-methods .method-arrow { font-size: 14px; }
+    }
   </style>
 </head>
 <body>
@@ -111,8 +123,16 @@
 <header class="header"><a class="brand" href="#about">Uichan Seok<span>Research &amp; scholarship</span></a><nav aria-label="Main navigation"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#cv">Background</a><a href="#contact">Contact</a></nav></header>
 <main id="main">
 <section id="about" class="hero">
-  <div><p class="eyebrow">Seoul National University</p><h1>Uichan Seok<span lang="ko">석의찬</span></h1><p class="role">Postdoctoral Researcher</p><p class="profile-links" aria-label="Professional profiles"><a href="https://scholar.google.co.kr/citations?user=_xDyJpkAAAAJ&amp;hl=ko">Google Scholar</a><span aria-hidden="true"> · </span><a href="https://orcid.org/0009-0008-8930-8509">ORCID</a><span aria-hidden="true"> · </span><a href="https://www.linkedin.com/in/uichan-seok/">LinkedIn</a></p><p class="intro">Decision-making under uncertainty for resilient regional infrastructure.</p><p class="bio">I am a Postdoctoral Researcher in the Structural/System Reliability Group at Seoul National University. My research combines uncertainty quantification, system reliability, and risk-informed optimization.</p></div>
-  <figure class="portrait"><div class="portrait-frame"><img src="assets/portrait.jpg?v=20261007" alt="Portrait of Uichan Seok" width="840" height="1120"></div><figcaption>Uncertainty · Risk · Optimization</figcaption></figure>
+  <div><p class="eyebrow">Seoul National University</p><h1>Uichan Seok<span lang="ko">석의찬</span></h1><p class="role">Postdoctoral Researcher</p><p class="profile-links" aria-label="Professional profiles"><a href="https://scholar.google.co.kr/citations?user=_xDyJpkAAAAJ&amp;hl=ko">Google Scholar</a><span aria-hidden="true"> · </span><a href="https://orcid.org/0009-0008-8930-8509">ORCID</a><span aria-hidden="true"> · </span><a href="https://www.linkedin.com/in/uichan-seok/">LinkedIn</a></p><p class="intro">Decision-making for resilient regional infrastructure.</p>
+  <div class="research-methods" role="group" aria-label="Research approach: uncertainty quantification, system risk assessment, risk-informed optimization">
+    <div class="method"><strong>Uncertainty</strong><span>Quantification</span></div>
+    <span class="method-arrow" aria-hidden="true">→</span>
+    <div class="method"><strong>Risk</strong><span>System reliability</span></div>
+    <span class="method-arrow" aria-hidden="true">→</span>
+    <div class="method"><strong>Optimization</strong><span>Informed decisions</span></div>
+  </div>
+  <p class="bio">I am part of the Structural/System Reliability Group at Seoul National University.</p></div>
+  <figure class="portrait"><div class="portrait-frame"><img src="assets/portrait.jpg?v=20261007" alt="Portrait of Uichan Seok" width="840" height="1120"></div></figure>
 </section>
 <section id="research" class="section research-review"><div class="section-heading"><h2>Regional infrastructure</h2></div>
 <div class="research-stories">
