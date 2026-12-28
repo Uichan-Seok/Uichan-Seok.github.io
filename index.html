@@ -441,6 +441,31 @@
       #publications .citation-details > summary {font-size:15px;}
     }
     @media(max-width:380px){.hero h1{font-size:26px;}}
+
+    /* Equal-width editorial flow: centered labels and connectors occupy their own space. */
+    #about .research-methods {
+      grid-template-columns: minmax(0,1fr) 32px minmax(0,1fr) 32px minmax(0,1fr);
+      column-gap: 12px;
+      align-items: start;
+      padding: 16px 0;
+    }
+    #about .research-methods .method { text-align:center; min-width:0; }
+    #about .research-methods .method strong { line-height:1.4; }
+    #about .research-methods .method span { margin-top:4px; line-height:1.5; }
+    #about .research-methods .method-arrow {
+      display:grid; place-items:center; align-self:start;
+      height:25.2px; line-height:1; color:var(--muted);
+    }
+    #about .research-methods .method-arrow svg { display:block; width:28px; height:14px; }
+    @media (max-width:760px){
+      #about .research-methods {
+        grid-template-columns:minmax(0,1fr) 16px minmax(0,1fr) 16px minmax(0,1fr);
+        column-gap:4px; padding:12px 0;
+      }
+      #about .research-methods .method-arrow { height:clamp(16.8px,5.11vw,22.4px); }
+      #about .research-methods .method-arrow svg { width:14px; height:10px; }
+      #about .research-methods .method span { line-height:1.45; }
+    }
   </style>
 </head>
 <body>
@@ -452,9 +477,9 @@
   <p class="bio">I am part of the Structural/System Reliability Group at Seoul National University.</p>
   <div class="research-methods" role="group" aria-label="Research approach: uncertainty quantification, system risk assessment, risk-informed optimization">
     <div class="method"><strong>Uncertainty</strong><span>Quantification</span></div>
-    <span class="method-arrow" aria-hidden="true">→</span>
+    <span class="method-arrow" aria-hidden="true"><svg viewBox="0 0 32 16" focusable="false" aria-hidden="true"><path d="M2 8h27m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
     <div class="method"><strong>Risk</strong><span>System reliability</span></div>
-    <span class="method-arrow" aria-hidden="true">→</span>
+    <span class="method-arrow" aria-hidden="true"><svg viewBox="0 0 32 16" focusable="false" aria-hidden="true"><path d="M2 8h27m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
     <div class="method"><strong>Optimization</strong><span>Informed decisions</span></div>
   </div>
   <p class="profile-links" aria-label="Professional profiles"><a href="https://scholar.google.co.kr/citations?user=_xDyJpkAAAAJ&amp;hl=ko">Google Scholar</a><span aria-hidden="true"> · </span><a href="https://orcid.org/0009-0008-8930-8509">ORCID</a><span aria-hidden="true"> · </span><a href="https://www.linkedin.com/in/uichan-seok/">LinkedIn</a></p></div>
