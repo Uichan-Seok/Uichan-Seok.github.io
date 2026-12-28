@@ -14,6 +14,7 @@
 <link rel="stylesheet" href="assets/research-review.css">
 <link rel="stylesheet" href="assets/snu-preview.css?v=20261104-home">
   <link rel="stylesheet" href="assets/readability.css?v=20261223">
+  <link rel="stylesheet" href="assets/fonts/editorial-fonts.css">
   <style>
     /* Bibliography: traditional author–year references with quiet editorial hierarchy. */
     #publications .section-heading { margin-bottom: 32px; }
@@ -116,6 +117,330 @@
       #about .research-methods .method span { font-size: 11px; }
       #about .research-methods .method-arrow { font-size: 14px; }
     }
+
+    /* Visual hierarchy, spacing and affordance system — 2026-12-28. */
+    :root {
+      --ink: #172b3b; --blue: #244d6a; --accent: #244d6a;
+      --muted: #495967; --body-copy: #344654; --line: #d9e2e8;
+      --surface: #f5f8fa; --paper: #fff;
+      --space-1: 8px; --space-2: 16px; --space-3: 24px;
+      --space-4: 32px; --space-6: 48px; --space-8: 64px;
+      --radius: 12px; --sans: "Pretendard Variable", Arial, Helvetica, sans-serif;
+      --serif: Georgia, "Times New Roman", serif;
+    }
+    body { font-family: var(--sans); font-size: 16px; line-height: 1.65; }
+    .header, main, footer { max-width: 1168px; padding-inline: 40px; }
+    .header { padding-block: 16px; gap: 24px; }
+    .brand { font-size: 20px; line-height: 1.25; }
+    .brand span { font-size: 12px; font-weight: 500; letter-spacing: .06em; margin-top: 4px; }
+    .header nav { gap: 8px; }
+    .header nav a { font-size: 14px; font-weight: 600; padding: 10px 12px; min-height: 44px; display: flex; align-items: center; border-radius: 8px; }
+    .header nav a:hover { background: var(--surface); text-decoration: underline; }
+    .hero { padding: var(--space-6) 0 var(--space-8); grid-template-columns: minmax(0,1fr) 256px; gap: var(--space-8); align-items: start; }
+    .hero .eyebrow { font-size: 12px; letter-spacing: .09em; margin: 0 0 8px; }
+    .hero h1 { font-size: clamp(42px, 5vw, 56px); line-height: 1.08; font-weight: 500; margin: 0 0 8px; letter-spacing: -.04em; }
+    .hero h1 span { display: inline-block; margin: 0 0 0 12px; font-size: 18px; font-weight: 500; letter-spacing: 0; vertical-align: middle; }
+    .hero .role { font-size: 16px; margin: 0 0 24px; font-weight: 600; }
+    .hero .intro { max-width: 620px; font-size: clamp(28px,3vw,34px); line-height: 1.25; margin: 0 0 12px; color: var(--ink); }
+    .hero .bio { font-size: 16px; max-width: 600px; margin: 0 0 24px; line-height: 1.6; }
+    #about .research-methods { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); max-width: 620px; padding: 16px 20px; margin: 0 0 24px; grid-template-columns: minmax(0,1fr) 18px minmax(0,.9fr) 18px minmax(0,1.1fr); gap: 8px; }
+    #about .research-methods .method strong { font-size: 20px; font-weight: 650; letter-spacing: -.02em; }
+    #about .research-methods .method span { font-size: 14px; line-height: 1.4; margin-top: 4px; }
+    #about .research-methods .method-arrow { color: var(--muted); font-size: 20px; }
+    .hero .profile-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; font-size: 14px; }
+    .hero .profile-links > span { display:none; }
+    .hero .profile-links a { display: inline-flex; align-items:center; padding: 8px 12px; min-height:44px; border:1px solid var(--line); border-radius:8px; color:var(--blue); font-weight: 600; text-decoration:none; }
+    .hero .profile-links a:hover { background:var(--surface); text-decoration: underline; border-color:var(--blue); }
+    .portrait { width: 100%; margin: 24px 0 0; }
+    .portrait-frame { height: 312px; border-radius: var(--radius); overflow:hidden; }
+    .section { padding: var(--space-6) 0; }
+    .section-heading h2, .contact h2 { font-size: 36px; font-weight: 500; line-height:1.2; letter-spacing:-.025em; }
+    .section-heading .eyebrow { margin-bottom: 8px; font-size:12px; }
+    #research .section-heading, #publications .section-heading, #cv .section-heading { margin-bottom: var(--space-4); }
+    #research .research-stories { gap: var(--space-3); align-items:start; }
+    #research .research-story { min-width:0; border:1px solid var(--line); border-radius:var(--radius); padding:var(--space-3); background:var(--surface); }
+    #research .story-heading h3 { font: 650 24px/1.25 var(--sans); letter-spacing:-.025em; color:var(--ink); margin: 0 0 var(--space-2); }
+    #research .research-questions .question-item { border-color:var(--line); padding-top:0; }
+    #research .research-questions .question-item > summary { display:flex; align-items:flex-start; gap:12px; justify-content:space-between; list-style:none; font: 500 16px/1.5 var(--sans); color:var(--blue); min-height:56px; padding:16px 0; margin-bottom:0; }
+    #research .research-questions .question-item > summary::-webkit-details-marker { display:none; }
+    #research .research-questions .question-item > summary::after { content:"+"; flex:0 0 auto; display:grid; place-items:center; border:1px solid var(--line); background:#fff; border-radius:50%; width:24px; height:24px; font:600 18px/1 var(--sans); }
+    #research .research-questions .question-item[open] > summary::after { content:"−"; border-color:var(--blue); }
+    #research .research-questions .question-item > summary:hover { color:#16384f; text-decoration:underline; text-underline-offset:3px; }
+    #research .research-brief { margin-top: 8px!important; }
+    #research .research-brief p { font-size: 16px!important; }
+    #research .research-reference .status { font-size:12px; font-weight:600; letter-spacing:0; text-transform:none; }
+    #research .research-reference a { font-size:14px; font-weight:600; }
+    #research .map-sources, #research .figure-hint { font-size:12px; }
+    #publications .citation-group h3 { font:650 20px/1.4 var(--sans); color:var(--ink); margin-bottom:16px; }
+    #publications .citation-list { max-width: 920px; font-size:16px; line-height:1.65; }
+    #publications .citation-list li { padding-bottom:16px; margin:0 0 16px; border-bottom:1px solid var(--line); }
+    #publications .citation-list li:last-child { border:0; padding-bottom:0; }
+    #publications .citation-title { font-weight:650; }
+    #publications .citation-details > summary { font-size:16px; min-height:48px; }
+    #publications .authorship-note { font-size:14px; }
+    #cv .academic-columns { gap:32px; }
+    #cv .academic-subhead { font:650 20px/1.3 var(--sans); margin-bottom:24px; border-bottom:2px solid var(--line); padding-bottom:12px; }
+    #cv .timeline article { grid-template-columns: 112px minmax(0,1fr); padding-bottom:16px; margin-bottom:16px; border-bottom:1px solid var(--line); }
+    #cv .timeline article:last-child { border-bottom:0; margin-bottom:0; }
+    #cv .timeline h3 { font-size:16px; font-weight:650; }
+    #cv .timeline .date { font-size:14px; font-weight:500; }
+    #cv .timeline p, #cv .timeline .doctoral-context p, #cv .timeline .doctoral-context .byun-affiliation { font-size:14px; }
+    #cv .timeline .disclosure.compact summary { font-size:14px; min-height:44px; }
+    #cv .academic-column > .disclosure > summary { min-height:44px; font-size:14px; }
+    #cv .honors h3 { font-size:20px; font-weight:650; }
+    #cv .honors ul { font-size:14px; line-height:1.55; }
+    #cv .honors li { gap:12px; margin-bottom:12px; }
+    .cv-request { padding:16px 0 0; }
+    .cv-request a { display:inline-flex; min-height:44px; align-items:center; gap:8px; border-radius:8px; background:var(--surface); padding:8px 16px; font-size:14px; }
+    .cv-request p { font-size:14px; }
+    .contact .button, .consent-actions button, .figure-dialog button { border-radius:8px; min-height:44px; font-size:14px; font-weight:600; }
+    .contact-label { font-size:12px; margin-bottom:16px; }
+    .contact .email { overflow-wrap:anywhere; }
+    footer, .privacy-controls button { font-size:12px; }
+    .privacy-controls button { min-height:44px; }
+    .analytics-consent { margin:0 0 0 auto; max-width: 480px; left:16px; right:16px; bottom:16px; padding:16px 24px; border-radius:var(--radius); }
+    .analytics-consent h2 { font:650 18px/1.3 var(--sans); margin-bottom:8px; }
+    .analytics-consent p { font-size:14px; line-height:1.5; margin-bottom:16px; }
+    .consent-actions { gap:8px; }
+    .figure-dialog { border-radius:var(--radius); }
+    a:focus-visible, summary:focus-visible, button:focus-visible { outline:3px solid var(--blue); outline-offset:3px; }
+    @media (max-width: 950px) {
+      .hero { gap:32px; grid-template-columns:minmax(0,1fr) 216px; }
+      .portrait-frame { height:270px; }
+      #research .research-stories { grid-template-columns:1fr; gap:16px; }
+      #cv .academic-columns { grid-template-columns:1fr; gap:32px; }
+    }
+    @media (max-width: 760px) {
+      .header,main,footer { padding-inline:24px; }
+      .header { display:block; padding-block:16px 8px; }
+      .brand { display:inline-block; }
+      .header nav { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); max-width:none; margin-top:8px; gap:4px; }
+      .header nav a { justify-content:center; white-space:nowrap; font-size:clamp(12px,3.3vw,14px); padding:8px 2px; }
+      .hero { grid-template-columns:minmax(0,1fr) 88px; padding:32px 0 40px; gap:16px; align-items:center; }
+      .hero > div { display:contents; }
+      .hero-identity { grid-row:1; grid-column:1; }
+      .hero h1 { font-size:clamp(32px,9vw,40px); }
+      .hero h1 span { display:block; font-size:16px; margin:4px 0 0; }
+      .hero .role { margin-bottom:0; font-size:14px; }
+      .hero .intro { grid-column:1/-1; font-size:28px; margin:8px 0 0; }
+      .hero .bio { grid-column:1/-1; margin:0; }
+      .hero .profile-links { grid-column:1/-1; }
+      #about .research-methods { grid-column:1/-1; margin:0; }
+      #about .research-methods { padding:12px; gap:4px; grid-template-columns:minmax(0,1.05fr) 12px minmax(0,.9fr) 12px minmax(0,1.15fr); }
+      #about .research-methods .method strong { font-size:clamp(14px,4vw,18px); }
+      #about .research-methods .method span { font-size:12px; }
+      #about .research-methods .method-arrow { font-size:14px; }
+      .portrait { grid-row:1; grid-column:2; width:88px; margin:0; }
+      .portrait-frame { height:112px; }
+      .section { padding:32px 0; }
+      .section-heading h2,.contact h2 { font-size:30px; }
+      #research .section-heading,#publications .section-heading,#cv .section-heading { margin-bottom:24px; }
+      #research .research-story { padding:16px; }
+      #research .story-heading h3 { font-size:24px; margin-bottom:8px; }
+      #publications .citation-list { font-size:16px; }
+      #cv .timeline article { grid-template-columns:1fr; gap:4px; }
+      .analytics-consent { max-width:480px; padding:16px; left:12px; right:12px; bottom:12px; }
+      .consent-actions button { flex:1 1 auto; }
+      footer { flex-wrap:wrap; gap:8px; }
+    }
+    @media(max-width:380px){
+      .header,main,footer { padding-inline:16px; }
+      .hero h1 { font-size:32px; }
+      .hero h1 span { margin-left:0; }
+      #about .research-methods { padding:10px; }
+    }
+    @media print {
+      .hero { padding:24px 0; }
+      .section { padding:24px 0; }
+      .analytics-consent { display:none !important; }
+      #research .research-story { break-inside:avoid; }
+    }
+
+    /* Editorial refinement: use typography and whitespace, not decorative boxes. */
+    .header,main,footer { max-width:1120px; }
+    .header nav a { border-radius:0; }
+    .header nav a:hover { background:none; text-decoration:underline; }
+    .hero { grid-template-columns:minmax(0,1fr) 272px; gap:48px; padding-top:56px; padding-bottom:48px; }
+    .hero h1 { font-size:54px; margin-bottom:8px; }
+    .hero .role { font-size:16px; font-weight:500; color:var(--muted); margin-bottom:32px; }
+    .hero .intro { font-size:36px; font-weight:500; line-height:1.22; color:var(--blue); margin-bottom:16px; max-width:650px; }
+    .hero .bio { font-size:16px; margin-bottom:24px; }
+    #about .research-methods { background:none; border:0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); border-radius:0; padding:16px 0; gap:8px; max-width:620px; margin-bottom:24px; align-items:start; }
+    #about .research-methods .method strong { font-size:20px; font-weight:650; }
+    #about .research-methods .method span { font-size:14px; color:var(--muted); }
+    #about .research-methods .method-arrow { align-self:start; line-height:1.3; color:var(--muted); }
+    .hero .profile-links { display:flex; align-items:center; flex-wrap:wrap; gap:16px; }
+    .hero .profile-links a { border:none; border-radius:0; min-height:44px; padding:0; text-decoration:underline; text-underline-offset:4px; text-decoration-color:#8096a6; font-weight:500; }
+    .hero .profile-links a:hover { background:none; text-decoration-color:currentColor; }
+    .portrait { margin-top:24px; }
+    .portrait-frame { height:340px; border:0; border-radius:4px; }
+    #research .research-stories { gap:32px; }
+    #research .research-story { border:0; border-top:2px solid var(--blue); border-radius:0; padding:16px 0 0; background:none; }
+    #research .story-heading h3 { font-size:24px; font-weight:650; letter-spacing:-.015em; margin:0 0 16px; }
+    #research .research-questions .question-item { border-top:1px solid var(--line); }
+    #research .research-questions .question-item > summary { color:var(--body-copy); font-weight:500; padding:16px 0; gap:16px; }
+    #research .research-questions .question-item > summary::after { content:"+"; width:20px; height:24px; border:none; background:none; border-radius:0; color:var(--blue); font-size:22px; font-weight:500; }
+    #research .research-questions .question-item[open] > summary::after { content:"−"; }
+    #research .research-questions .question-item[open] > summary { color:var(--blue); font-weight:600; }
+    #research .research-questions .question-item > summary:hover { color:var(--blue); }
+    #publications .citation-group h3 { color:var(--blue); font-size:20px; }
+    #publications .citation-list li { padding-bottom:12px; margin-bottom:12px; }
+    #cv .cv-request a { background:none; padding:0; border-radius:0; font-weight:600; text-underline-offset:4px; }
+    .contact .button,.consent-actions button,.figure-dialog button { border-radius:4px; }
+    .analytics-consent { border-radius:4px; }
+    @media(max-width:950px){
+      .hero { grid-template-columns:minmax(0,1fr) 216px; gap:32px; padding-top:40px; }
+      .portrait-frame { height:270px; }
+      #research .research-stories { gap:24px; }
+    }
+    @media(max-width:760px){
+      .hero { grid-template-columns:minmax(0,1fr) 88px; gap:16px; padding-top:32px; padding-bottom:32px; }
+      .hero h1 { font-size:clamp(32px,9vw,40px); }
+      .hero .role { font-size:14px; margin-bottom:0; }
+      .hero .intro { font-size:30px; margin:8px 0 0; }
+      .hero .bio { margin:0; }
+      #about .research-methods { padding:12px 0; gap:4px; margin:0; }
+      #about .research-methods .method strong { font-size:clamp(14px,4vw,18px); }
+      #about .research-methods .method span { font-size:12px; }
+      .hero .profile-links { gap:16px; }
+      .hero .profile-links a { font-size:14px; font-weight:500; }
+      .portrait { margin:0; }
+      .portrait-frame { height:112px; }
+      #research .research-story { padding:16px 0 0; }
+      #research .story-heading h3 { font-size:23px; }
+      #research .research-stories { gap:24px; }
+    }
+
+    /* Self-hosted Poppins, used on the research CV. */
+    :root { --sans:"Poppins","Pretendard Variable",Arial,Helvetica,sans-serif; --serif:var(--sans); }
+    body {font-family:var(--sans); font-size:15px; line-height:1.72;}
+    h1,h2,.intro,.contact .email {font-family:var(--serif);}
+    .brand {font-weight:600; font-size:19px;}
+    .brand span {font-size:11px; letter-spacing:.08em; font-weight:400;}
+    .header nav a {font-size:13px; font-weight:500;}
+    .hero {padding-top:48px; padding-bottom:40px;}
+    .hero h1 {font-family:var(--serif); font-weight:600; font-size:50px; letter-spacing:-.04em;}
+    .hero h1 span {font-family:"Pretendard Variable",sans-serif!important;}
+    .hero .eyebrow {font-size:11px; letter-spacing:.09em;}
+    .hero .role {font-size:15px; font-weight:500; margin-bottom:24px;}
+    .hero .intro {font-size:34px; line-height:1.31; letter-spacing:-.035em; max-width:660px; font-weight:400;}
+    .hero .bio {font-size:15px; line-height:1.7; margin-bottom:24px;}
+    #about .research-methods {padding:16px 0;}
+    #about .research-methods .method strong {font-size:19px; font-weight:600; letter-spacing:-.025em;}
+    #about .research-methods .method span {font-size:13px; font-weight:400;}
+    #about .research-methods .method-arrow {font-family:"Pretendard Variable",Arial,sans-serif;}
+    .hero .profile-links {gap:20px;}
+    .hero .profile-links a {font-size:13px;}
+    .section-heading h2,.contact h2 {font:500 34px/1.2 var(--serif); letter-spacing:-.035em;}
+    .section-heading .eyebrow {font-size:11px;}
+    #research .story-heading h3 {font:600 22px/1.3 var(--sans); letter-spacing:-.04em;}
+    #research .research-questions .question-item > summary {font:400 15px/1.6 var(--sans); letter-spacing:-.01em;}
+    #research .research-questions .question-item[open] > summary {font-weight:500;}
+    #research .research-brief p {font-size:15px!important; font-weight:400; line-height:1.7!important;}
+    #research .research-reference .status {font-size:12px; font-weight:500;}
+    #research .research-reference .research-reference-title {font-size:14px; font-weight:500; display:block; color:var(--ink);}
+    #publications .citation-group h3,#cv .academic-subhead,#cv .honors h3 {font:600 18px/1.4 var(--sans); letter-spacing:-.02em;}
+    #publications .citation-list {font-size:15px; line-height:1.75;}
+    #publications .citation-list strong,#publications .citation-title {font-weight:600;}
+    #publications .citation-list em {font-family:var(--sans); font-weight:400; font-style:italic;}
+    #publications .citation-details > summary {font-size:15px; font-weight:500;}
+    #publications .authorship-note {font-size:13px;}
+    #cv .timeline h3 {font-size:15px; font-weight:600;}
+    #cv .timeline p,#cv .timeline .doctoral-context p,#cv .honors ul {font-size:14px;}
+    #cv .timeline .date {font-size:13px;}
+    #cv .honors li .finalist-text {text-decoration:none; font-weight:500;}
+    #cv .timeline .disclosure.compact summary,#cv .academic-column > .disclosure > summary {font-size:13px; font-weight:500;}
+    .analytics-consent h2,.figure-dialog-toolbar h2 {font:600 16px/1.35 var(--sans);}
+    .contact .button,.consent-actions button,.figure-dialog button {font-weight:500; font-size:13px;}
+    @media (max-width:760px){
+      .header nav a {font-size:clamp(11px,3.1vw,13px);}
+      .hero {padding:32px 0;}
+      .hero h1 {font-size:clamp(29px,8.4vw,36px); line-height:1.1;}
+      .hero .eyebrow {font-size:10px;}
+      .hero .role {font-size:12px; margin:0;}
+      .hero .intro {font-size:27px; margin:8px 0 0;}
+      .hero .bio {font-size:14px; margin:0;}
+      #about .research-methods {padding:12px 0; grid-template-columns:minmax(0,1.08fr) 12px minmax(0,.86fr) 12px minmax(0,1.16fr);}
+      #about .research-methods .method strong {font-size:clamp(12px,3.65vw,16px); letter-spacing:-.035em;}
+      #about .research-methods .method span {font-size:11px;}
+      .hero .profile-links a {font-size:12px;}
+      .section-heading h2,.contact h2 {font-size:28px;}
+      #research .story-heading h3 {font-size:21px;}
+      #publications .citation-list {font-size:14px;}
+    }
+    @media(max-width:380px){.hero h1{font-size:29px;}}
+
+    /* Unified Poppins type system. */
+    h1,h2,h3,.brand,.role,.email,.contact .email {font-family:var(--sans);}
+    .hero h1 {font-family:var(--sans); font-size:48px; font-weight:600; letter-spacing:-.045em; line-height:1.16;}
+    .hero .intro {font:500 32px/1.35 var(--sans); letter-spacing:-.035em;}
+    .section-heading h2,.contact h2 {font:600 32px/1.25 var(--sans); letter-spacing:-.04em;}
+    #research .story-heading h3 {font:600 24px/1.3 var(--sans);}
+    #publications .citation-group h3,#cv .academic-subhead,#cv .honors h3 {font:600 20px/1.4 var(--sans);}
+    .contact .contact-emails .email {font:500 20px/1.5 var(--sans);}
+    @media(max-width:760px){
+      .hero h1 {font-size:clamp(26px,7.7vw,32px);letter-spacing:-.045em;}
+      .hero .intro {font-size:27px;line-height:1.34;}
+      .section-heading h2,.contact h2 {font-size:26px;}
+      #research .story-heading h3 {font-size:21px;}
+      #publications .citation-group h3,#cv .academic-subhead,#cv .honors h3 {font-size:18px;}
+      .contact .contact-emails .email {font-size:18px;}
+    }
+    @media(max-width:380px){.hero h1{font-size:26px;}}
+
+    /* All English text uses one family; Korean uses the existing Pretendard. */
+    body,main,footer,header,button,summary,input,textarea,select {font-family:var(--sans);}
+    .hero .intro {font-family:var(--sans); font-weight:500;}
+    .hero .research-methods .method-arrow {font-family:var(--sans)!important;}
+    #research .research-questions .question-item > summary, .figure-dialog-toolbar h2,
+    .analytics-consent h2, #cv .academic-subhead, #publications .citation-group h3 {font-family:var(--sans);}
+    @media(max-width:760px){.hero .intro {font-size:26px;line-height:1.36;}}
+
+    /* Balanced hierarchy: fewer weights and a predictable type scale. */
+    body {font-size:16px; font-weight:400; line-height:1.65;}
+    .brand {font-size:18px;font-weight:600;}
+    .brand span {font-weight:400;}
+    .header nav a {font-size:14px;font-weight:500;}
+    .hero h1 {font-size:44px;line-height:1.2;font-weight:600;letter-spacing:-.035em;}
+    .hero h1 span {font-size:17px;font-weight:500;}
+    .hero .role {font-size:15px;font-weight:400;line-height:1.5;}
+    .hero .intro {font-size:30px;line-height:1.36;font-weight:500;letter-spacing:-.025em;}
+    .hero .bio {font-size:16px;line-height:1.65;font-weight:400;max-width:680px;}
+    #about .research-methods .method strong {font-size:18px;font-weight:500;letter-spacing:-.02em;}
+    #about .research-methods .method span {font-size:14px;font-weight:400;}
+    .hero .profile-links a {font-size:14px;font-weight:400;}
+    .section-heading h2,.contact h2 {font-size:28px;line-height:1.3;font-weight:600;letter-spacing:-.025em;}
+    #research .story-heading h3 {font-size:22px;line-height:1.35;font-weight:500;letter-spacing:-.02em;}
+    #research .research-questions .question-item > summary {font-size:16px;font-weight:400;line-height:1.6;}
+    #research .research-questions .question-item[open] > summary {font-weight:500;}
+    #research .research-brief p {font-size:16px!important;}
+    #publications .citation-group h3,#cv .academic-subhead,#cv .honors h3 {font-size:18px;font-weight:500;line-height:1.4;}
+    #publications .citation-list {font-size:16px;line-height:1.65;}
+    #publications .citation-title {font-weight:500;}
+    #publications .citation-list strong {font-weight:600;}
+    #publications .citation-details > summary {font-size:16px;font-weight:500;}
+    #cv .timeline h3 {font-size:16px;font-weight:500;line-height:1.45;}
+    #cv .timeline p,#cv .timeline .doctoral-context p,#cv .honors ul {font-size:14px;line-height:1.6;}
+    #cv .timeline .date {font-size:13px;line-height:1.5;font-weight:400;}
+    #cv .honors li .finalist-text {font-weight:400;}
+    .contact .contact-emails .email {font-size:20px;font-weight:500;}
+    @media(max-width:760px){
+      .header nav a {font-size:clamp(11px,3.1vw,13px);}
+      .hero h1 {font-size:clamp(26px,7.7vw,32px);letter-spacing:-.035em;}
+      .hero h1 span{font-size:15px;}
+      .hero .role {font-size:13px;}
+      .hero .intro {font-size:24px;line-height:1.4;}
+      .hero .bio {font-size:15px;}
+      #about .research-methods .method strong {font-size:clamp(12px,3.65vw,16px);}
+      #about .research-methods .method span {font-size:11px;}
+      .hero .profile-links a {font-size:13px;}
+      .section-heading h2,.contact h2 {font-size:24px;}
+      #research .story-heading h3 {font-size:20px;}
+      #research .research-questions .question-item > summary {font-size:15px;}
+      #publications .citation-list {font-size:15px;}
+      #publications .citation-details > summary {font-size:15px;}
+    }
+    @media(max-width:380px){.hero h1{font-size:26px;}}
   </style>
 </head>
 <body>
@@ -123,7 +448,8 @@
 <header class="header"><a class="brand" href="#about">Uichan Seok<span>Research &amp; scholarship</span></a><nav aria-label="Main navigation"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#cv">Background</a><a href="#contact">Contact</a></nav></header>
 <main id="main">
 <section id="about" class="hero">
-  <div><p class="eyebrow">Seoul National University</p><h1>Uichan Seok<span lang="ko">석의찬</span></h1><p class="role">Postdoctoral Researcher</p><p class="profile-links" aria-label="Professional profiles"><a href="https://scholar.google.co.kr/citations?user=_xDyJpkAAAAJ&amp;hl=ko">Google Scholar</a><span aria-hidden="true"> · </span><a href="https://orcid.org/0009-0008-8930-8509">ORCID</a><span aria-hidden="true"> · </span><a href="https://www.linkedin.com/in/uichan-seok/">LinkedIn</a></p><p class="intro">Decision-making for resilient regional infrastructure.</p>
+  <div><div class="hero-identity"><p class="eyebrow">Seoul National University</p><h1>Uichan Seok<span lang="ko">석의찬</span></h1><p class="role">Postdoctoral Researcher</p></div><p class="intro">Decision-making for resilient regional infrastructure.</p>
+  <p class="bio">I am part of the Structural/System Reliability Group at Seoul National University.</p>
   <div class="research-methods" role="group" aria-label="Research approach: uncertainty quantification, system risk assessment, risk-informed optimization">
     <div class="method"><strong>Uncertainty</strong><span>Quantification</span></div>
     <span class="method-arrow" aria-hidden="true">→</span>
@@ -131,14 +457,14 @@
     <span class="method-arrow" aria-hidden="true">→</span>
     <div class="method"><strong>Optimization</strong><span>Informed decisions</span></div>
   </div>
-  <p class="bio">I am part of the Structural/System Reliability Group at Seoul National University.</p></div>
+  <p class="profile-links" aria-label="Professional profiles"><a href="https://scholar.google.co.kr/citations?user=_xDyJpkAAAAJ&amp;hl=ko">Google Scholar</a><span aria-hidden="true"> · </span><a href="https://orcid.org/0009-0008-8930-8509">ORCID</a><span aria-hidden="true"> · </span><a href="https://www.linkedin.com/in/uichan-seok/">LinkedIn</a></p></div>
   <figure class="portrait"><div class="portrait-frame"><img src="assets/portrait.jpg?v=20261007" alt="Portrait of Uichan Seok" width="840" height="1120"></div></figure>
 </section>
-<section id="research" class="section research-review"><div class="section-heading"><h2>Regional infrastructure</h2></div>
+<section id="research" class="section research-review"><div class="section-heading"><p class="eyebrow">Research</p><h2>Regional infrastructure</h2></div>
 <div class="research-stories">
-<article class="research-story" aria-labelledby="regional-title"><div class="story-heading"><h3 id="regional-title">Buildings</h3></div><div class="story-copy research-questions"><details class="disclosure research-details question-item" id="regional-retrofit-question"><summary id="regional-retrofit-prompt">Which buildings should a community retrofit first with a limited budget?</summary><div class="question-content" id="regional-retrofit-content"><div class="research-brief"><p>My <strong>BORM-MILP</strong> formulation identifies building retrofits that meet a modeled disaster-loss risk target at minimum cost.</p><p>It combines the buffered optimization and reliability method (BORM) with mixed-integer linear programming (MILP), using simulated losses to make regional retrofit decisions.</p></div><figure class="research-figure paper-result"><a class="paper-figure-open" href="assets/paper-figures/seok-2025-fig4b.jpeg" data-title="Structural Safety (2025) · Fig. 4(b)" data-description="Fig. 4(b): DBSCAN-clustered retrofit solution at target buffered failure probability 0.2. The study analyzes 1,000 buildings selected by real market value under the modeled earthquake and tsunami scenario. Circles denote retrofit and crosses non-retrofit; symbol size is proportional to neighborhood building count. Source: Seok et al. (2025), Structural Safety 114, 102556. DOI: 10.1016/j.strusafe.2024.102556. Accepted manuscript CC BY-NC-ND; embedded basemap credits retained." aria-label="Enlarge Structural Safety (2025) · Fig. 4(b)"><img src="assets/paper-figures/seok-2025-fig4b.jpeg" alt="Published retrofit-selection result for Seaside at target buffered failure probability0.2. Yellow circles represent retrofit selections and crosses represent non-retrofit selections in the DBSCAN-clustered view; marker size reflects neighborhood building counts."></a><figcaption><span class="map-limit">Fig. 4(b) · Seaside, 1,000-building study; target buffered failure probability 0.2. Clustered symbols represent neighborhoods, not individual buildings.</span><span class="map-sources">Seok et al. (2025), Structural Safety. <a href="https://eprints.gla.ac.uk/365151/">Accepted manuscript</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>. Original basemap credits retained in the image.</span><span class="figure-hint">Select figure to enlarge</span></figcaption></figure><ul class="question-papers"><li><p class="research-reference"><span class="status">Published · Structural Safety, 2025</span><a href="https://doi.org/10.1016/j.strusafe.2024.102556">Regional retrofit optimization <span aria-hidden="true">↗</span></a></p></li></ul></div></details><details class="disclosure research-details question-item" id="community-resilience-question"><summary>How can communities assess the combined effects of disasters on infrastructure services?</summary><div class="question-content"><div class="research-brief"><p>My collaborative research examines how probabilistic system models can support community-scale disaster risk and resilience assessment.</p></div><ul class="question-papers"><li><p class="research-reference"><span class="status">Conference presentation · KSCE, 2026</span><a href="#publications">Community disaster resilience assessment <span aria-hidden="true">↗</span></a></p></li></ul></div></details></div></article>
+<article class="research-story" aria-labelledby="regional-title"><div class="story-heading"><h3 id="regional-title">Buildings</h3></div><div class="story-copy research-questions"><details class="disclosure research-details question-item" id="regional-retrofit-question"><summary id="regional-retrofit-prompt">Which buildings should a community retrofit first with a limited budget?</summary><div class="question-content" id="regional-retrofit-content"><div class="research-brief"><p>My <strong>BORM-MILP</strong> formulation identifies building retrofits that meet a modeled disaster-loss risk target at minimum cost.</p><p>It combines the buffered optimization and reliability method (BORM) with mixed-integer linear programming (MILP), using simulated losses to make regional retrofit decisions.</p></div><figure class="research-figure paper-result"><a class="paper-figure-open" href="assets/paper-figures/seok-2025-fig4b.jpeg" data-title="Structural Safety (2025) · Fig. 4(b)" data-description="Fig. 4(b): DBSCAN-clustered retrofit solution at target buffered failure probability 0.2. The study analyzes 1,000 buildings selected by real market value under the modeled earthquake and tsunami scenario. Circles denote retrofit and crosses non-retrofit; symbol size is proportional to neighborhood building count. Source: Seok et al. (2025), Structural Safety 114, 102556. DOI: 10.1016/j.strusafe.2024.102556. Accepted manuscript CC BY-NC-ND; embedded basemap credits retained." aria-label="Enlarge Structural Safety (2025) · Fig. 4(b)"><img src="assets/paper-figures/seok-2025-fig4b.jpeg" alt="Published retrofit-selection result for Seaside at target buffered failure probability0.2. Yellow circles represent retrofit selections and crosses represent non-retrofit selections in the DBSCAN-clustered view; marker size reflects neighborhood building counts."></a><figcaption><span class="map-limit">Fig. 4(b) · Seaside, 1,000-building study; target buffered failure probability 0.2. Clustered symbols represent neighborhoods, not individual buildings.</span><span class="map-sources">Seok et al. (2025), Structural Safety. <a href="https://eprints.gla.ac.uk/365151/">Accepted manuscript</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>. Original basemap credits retained in the image.</span><span class="figure-hint">Select figure to enlarge</span></figcaption></figure><ul class="question-papers"><li><p class="research-reference"><span class="status">Published · Structural Safety, 2025</span><a href="https://doi.org/10.1016/j.strusafe.2024.102556">Regional retrofit optimization <span aria-hidden="true">↗</span></a></p></li></ul></div></details><details class="disclosure research-details question-item" id="community-resilience-question"><summary>How can communities assess the combined effects of disasters on infrastructure services?</summary><div class="question-content"><div class="research-brief"><p>My collaborative research examines how probabilistic system models can support community-scale disaster risk and resilience assessment.</p></div><ul class="question-papers"><li><p class="research-reference"><span class="status">Conference presentation · KSCE, 2026</span><span class="research-reference-title">Community disaster resilience assessment</span></p></li></ul></div></details></div></article>
 <article class="research-story" aria-labelledby="plant-title"><div class="story-heading"><h3 id="plant-title">Industrial Plants</h3></div><div class="story-copy research-questions"><details class="disclosure research-details question-item" id="plant-multihazard-question"><summary>How can we assess earthquake-induced fire and explosion risks at industrial plants?</summary><div class="question-content"><div class="research-brief"><p>I contributed to a <strong>Bayesian network</strong> approach for probabilistic multi-hazard safety assessment of industrial facilities exposed to earthquake-induced fire and explosion.</p></div><ul class="question-papers"><li><p class="research-reference"><span class="status">Published · COSEIK, 2024</span><a href="https://doi.org/10.7734/COSEIK.2024.37.3.205">Bayesian network-based multi-hazard safety assessment <span aria-hidden="true">↗</span></a></p></li></ul></div></details></div></article>
-<article class="research-story" aria-labelledby="energy-title"><div class="story-heading"><h3 id="energy-title">Power Grids</h3></div><div class="story-copy research-questions"><details class="disclosure research-details question-item" id="climate-adequacy-question"><summary id="climate-adequacy-prompt">Which climate conditions could expose a renewable-dominant grid to electricity shortages?</summary><div class="question-content" id="climate-adequacy-content"><div class="research-brief"><p>My <strong>climate-informed daily dispatch</strong> framework uses direct current optimal power flow (<strong>DC-OPF</strong>) to compare the probability and tail severity of electricity shortages under alternative demand, renewable siting, and transmission conditions.</p><p>In the Great Britain numerical case study, it maps winter shortage risk alongside transmission constraints active during system shortfalls.</p></div><figure class="research-figure paper-result"><a class="paper-figure-open" href="assets/paper-figures/climate-adequacy-submitted-fig12.png" data-title="Climate-informed adequacy stress testing · Fig. 12 (submitted)" data-description="Fig. 12: Pooled DJF spatial synthesis of bus adequacy risk and line-level binding probability. Panels a–c: Existing, Uniform and Demand-proportionate siting. Node fill: bus LOLP; node area: bus CVaR0.95; line width: the probability of an individual line binding among system-shortfall day-members. All panels use common scales, baseline demand D0, DC reliability dispatch and original pairing. Each panel pools 49,500 winter day-members from 11 ensemble members over 2020–2069. Connections show model topology for the stated numerical case study, rather than physical line routes. Source: Seok et al., earlier submitted manuscript." aria-label="Enlarge Climate-informed adequacy stress testing · Fig. 12 (submitted)"><img src="assets/paper-figures/climate-adequacy-submitted-fig12.png" alt="Submitted Fig.12 compares Existing,Uniform,and Demand-proportionate renewable siting on the reduced GB model in winter. Node fill indicates bus LOLP,node area CVaR0.95,and line width conditional line-binding probability."></a><figcaption><span class="map-limit">Fig. 12 · Winter (DJF) model results. Node colour: shortage probability; size: tail severity (CVaR₀.₉₅); line width: binding probability conditional on system shortfall.</span><span class="map-sources">Seok et al. · Figure from an earlier submitted manuscript. Baseline demand D₀; 11 ensemble members, 2020–2069. Model connections are not physical line routes.</span><span class="figure-hint">Select figure to enlarge</span></figcaption></figure><ul class="question-papers"><li><p class="research-reference"><span class="status">Manuscript in revision</span><a href="#publications">Climate-informed stress testing <span aria-hidden="true">↗</span></a></p></li><li><p class="research-reference"><span class="status">Open-source software</span><a href="https://github.com/Uichan-Seok/climate-informed-reliability-dispatch">Explore the dispatch model <span aria-hidden="true">↗</span></a></p><p>Includes a deterministic synthetic example for software verification, not the data needed to reproduce the manuscript results.</p></li></ul></div></details><details class="disclosure research-details question-item" id="sustained-shortfall-question"><summary>How can long-duration storage reduce the risk of sustained electricity shortages?</summary><div class="question-content"><div class="research-brief"><p>My ongoing research combines generative weather scenario modeling with sequential grid dispatch. The aim is to assess how prolonged weather patterns influence storage performance and electricity shortfalls over consecutive days.</p></div><ul class="question-papers"><li><p class="research-reference"><span class="status">Ongoing research</span><a href="#publications">Weather ensemble augmentation and storage <span aria-hidden="true">↗</span></a></p></li></ul></div></details></div></article></div>
+<article class="research-story" aria-labelledby="energy-title"><div class="story-heading"><h3 id="energy-title">Power Grids</h3></div><div class="story-copy research-questions"><details class="disclosure research-details question-item" id="climate-adequacy-question"><summary id="climate-adequacy-prompt">Which climate conditions could expose a renewable-dominant grid to electricity shortages?</summary><div class="question-content" id="climate-adequacy-content"><div class="research-brief"><p>My <strong>climate-informed daily dispatch</strong> framework uses direct current optimal power flow (<strong>DC-OPF</strong>) to compare the probability and tail severity of electricity shortages under alternative demand, renewable siting, and transmission conditions.</p><p>In the Great Britain numerical case study, it maps winter shortage risk alongside transmission constraints active during system shortfalls.</p></div><figure class="research-figure paper-result"><a class="paper-figure-open" href="assets/paper-figures/climate-adequacy-submitted-fig12.png" data-title="Climate-informed adequacy stress testing · Fig. 12 (submitted)" data-description="Fig. 12: Pooled DJF spatial synthesis of bus adequacy risk and line-level binding probability. Panels a–c: Existing, Uniform and Demand-proportionate siting. Node fill: bus LOLP; node area: bus CVaR0.95; line width: the probability of an individual line binding among system-shortfall day-members. All panels use common scales, baseline demand D0, DC reliability dispatch and original pairing. Each panel pools 49,500 winter day-members from 11 ensemble members over 2020–2069. Connections show model topology for the stated numerical case study, rather than physical line routes. Source: Seok et al., earlier submitted manuscript." aria-label="Enlarge Climate-informed adequacy stress testing · Fig. 12 (submitted)"><img src="assets/paper-figures/climate-adequacy-submitted-fig12.png" alt="Submitted Fig.12 compares Existing,Uniform,and Demand-proportionate renewable siting on the reduced GB model in winter. Node fill indicates bus LOLP,node area CVaR0.95,and line width conditional line-binding probability."></a><figcaption><span class="map-limit">Fig. 12 · Winter (DJF) model results. Node colour: shortage probability; size: tail severity (CVaR₀.₉₅); line width: binding probability conditional on system shortfall.</span><span class="map-sources">Seok et al. · Figure from an earlier submitted manuscript. Baseline demand D₀; 11 ensemble members, 2020–2069. Model connections are not physical line routes.</span><span class="figure-hint">Select figure to enlarge</span></figcaption></figure><ul class="question-papers"><li><p class="research-reference"><span class="status">Manuscript in revision</span><span class="research-reference-title">Climate-informed stress testing</span></p></li><li><p class="research-reference"><span class="status">Open-source software</span><a href="https://github.com/Uichan-Seok/climate-informed-reliability-dispatch">Explore the dispatch model <span aria-hidden="true">↗</span></a></p><p>Includes a deterministic synthetic example for software verification, not the data needed to reproduce the manuscript results.</p></li></ul></div></details><details class="disclosure research-details question-item" id="sustained-shortfall-question"><summary>How can long-duration storage reduce the risk of sustained electricity shortages?</summary><div class="question-content"><div class="research-brief"><p>My ongoing research combines generative weather scenario modeling with sequential grid dispatch. The aim is to assess how prolonged weather patterns influence storage performance and electricity shortfalls over consecutive days.</p></div><ul class="question-papers"><li><p class="research-reference"><span class="status">Ongoing research</span><span class="research-reference-title">Weather ensemble augmentation and storage</span></p></li></ul></div></details></div></article></div>
 
 </section>
 <section id="publications" class="section bibliography" aria-labelledby="publications-heading">
